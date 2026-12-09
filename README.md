@@ -1,13 +1,15 @@
 ## Isaac Wong
 Grade 12 Student @ Richmond Green Secondary School
 
+Part of RGSS Robotic - Vex V5
+
 Programming Languages I know:
 - C++
 - Java
 - Javascript/Typescript
 - Python
 
-I’m currently working on fullstack development @ [Savi Finance](financesavi.com)
+🔭 I’m currently working on fullstack development @ [Savi Finance](financesavi.com)
 <!--
 **isaacw0/isaacw0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
