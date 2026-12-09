@@ -1,8 +1,7 @@
 ## Isaac Wong
 Grade 12 Student @ Richmond Green Secondary School
-
-Part of RGSS Robotics - Vex V5
-Dmoj Account - https://dmoj.ca/user/Isaacw0
+- Part of RGSS Robotics - Vex V5
+- Dmoj Account - https://dmoj.ca/user/Isaacw0
 
 Programming Languages I know:
 - C++
